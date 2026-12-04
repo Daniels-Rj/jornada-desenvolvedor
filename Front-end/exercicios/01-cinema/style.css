@@ -1,11 +1,15 @@
 * {
     font-family: sans-serif;
+    font-weight: 800;
+    
 }
 
-.Rio {
-    color: blue;
+a {
+    color: rgb(134, 63, 63);
+    
 }
 
-.SP {
-    color: brown;
+.sp a {
+    color: rgb(42, 147, 165);
+    
 }
